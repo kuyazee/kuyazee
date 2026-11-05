@@ -1,6 +1,6 @@
 ### Hi there 👋
 
-📆 &nbsp; Over **30+ applications** built and/or maintained over my 8+ years of experience across several industries
+📆 &nbsp; Over **30+ applications** built and/or maintained over my 9+ years of experience across several industries
 
 🚧 &nbsp; Started work at a new venture, details to follow.... (July 2025-Present)
 
