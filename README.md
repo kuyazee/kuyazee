@@ -1,5 +1,14 @@
 ### Hi there 👋
 
+### Open-source Dart and Flutter packages
+
+| Package | What it does | Install |
+| --- | --- | --- |
+| [foldable_ext](https://github.com/kuyazee/foldable_ext) | Preview iPhone Duo layouts on Android foldables. | [pub.dev](https://pub.dev/packages/foldable_ext) |
+| [version_assist](https://github.com/kuyazee/version_assist) | Bump Dart and Flutter versions and build numbers. | [pub.dev](https://pub.dev/packages/version_assist) |
+| [pwa_safe_area](https://github.com/kuyazee/pwa_safe_area) | Fix zero safe-area insets in Flutter PWAs on iOS. | [pub.dev](https://pub.dev/packages/pwa_safe_area) |
+| [low_level_widgets](https://github.com/kuyazee/low_level_widgets) | Add padding and child spacing to a Flutter `Column`. | [pub.dev](https://pub.dev/packages/low_level_widgets) |
+
 📆 &nbsp; Over **30+ applications** built and/or maintained over my 9+ years of experience across several industries
 
 🚧 &nbsp; Started work at a new venture, details to follow.... (July 2025-Present)
